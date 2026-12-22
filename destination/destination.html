@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Explore Sabaragamuwa</title>
+  <link rel="icon" type="image/png" href="../images/logo.png">
+  <meta name="description" content="Explore 12 iconic destinations across Ratnapura and Kegalle in Sabaragamuwa Province — waterfalls, rainforests, sacred peaks, wildlife, and heritage.">
+  <link rel="stylesheet" href="../css/shared.css">
+  <link rel="stylesheet" href="destinations.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="top-header">
+    <div class="nav-wrapper">
+      <a href="../index.html" class="brand-logo">
+        <span class="logo-icon-badge">
+          <img src="../images/logo.png" alt="Explore Sabaragamuwa logo">
+        </span>
+        <span class="logo-text-main">Explore</span><span class="highlight">Sabaragamuwa</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="destination.html" class="nav-link active" aria-current="page">Destination</a></li>
+          <li><a href="../package/packages.html" class="nav-link">Package</a></li>
+          <li><a href="../map/map-feedback.html" class="nav-link">Map &amp; Feedback</a></li>
+          <li><a href="../contact/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero-banner destination-hero">
+      <div class="page-hero-inner destination-hero-grid">
+        <div>
+          <span class="hero-tag">12 CURATED WONDERS · RATNAPURA &amp; KEGALLE</span>
+          <h1>Find Your Next <span>Adventure</span></h1>
+          <p>From misty mountain trails to hidden waterfalls and ancient cultural sites, discover the natural beauty and living heritage of Sabaragamuwa Province.</p>
+        </div>
+
+        <div class="hero-notes">
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20L10 8l4.5 6.5L17.5 11 21 20H3z"/></svg></span>
+            <div>
+              <strong>Into the Mountains</strong>
+              <p>Breathtaking peaks, cloud forests, and panoramic sunrise viewpoints.</p>
+            </div>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3s6 6.8 6 11a6 6 0 1 1-12 0c0-4.2 6-11 6-11z"/></svg></span>
+            <div>
+              <strong>Chasing Waterfalls</strong>
+              <p>Hidden cascades and refreshing natural escapes across both districts.</p>
+            </div>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.8-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg></span>
+            <div>
+              <strong>Explore Beyond the Ordinary</strong>
+              <p>Nature, culture, wildlife, and adventure in one unforgettable province.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">YOUR JOURNEY STARTS HERE</span>
+          <h2>Explore the Province</h2>
+          <p>Search by name, filter by district or category, or let our compass pick a surprise adventure for you.</p>
+        </div>
+
+        <div class="search-panel">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="destinationSearch" placeholder="Search destinations (e.g. waterfall, Sinharaja, Kegalle)..." aria-label="Search destinations">
+            <button id="searchBtn" class="search-btn" type="button">Search</button>
+          </div>
+
+          <div class="filter-group">
+            <label for="districtFilter">District</label>
+            <select id="districtFilter">
+              <option value="all">All Districts</option>
+              <option value="ratnapura">Ratnapura</option>
+              <option value="kegalle">Kegalle</option>
+            </select>
+          </div>
+
+          <button id="randomDestination" class="random-btn" type="button"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg> Pick My Adventure</button>
+        </div>
+
+        <div class="category-filters" role="group" aria-label="Filter by category">
+          <button class="filter-btn active" data-category="all" type="button">All Places</button>
+          <button class="filter-btn" data-category="waterfall" type="button">Waterfalls</button>
+          <button class="filter-btn" data-category="nature" type="button">Nature &amp; Forests</button>
+          <button class="filter-btn" data-category="adventure" type="button">Adventure</button>
+          <button class="filter-btn" data-category="culture" type="button">Culture &amp; Heritage</button>
+          <button class="filter-btn" data-category="wildlife" type="button">Wildlife</button>
+          <button class="filter-btn" data-category="mountain" type="button">Mountains &amp; Hiking</button>
+        </div>
+
+        <div class="results-heading">
+          <h3>Destinations to Discover</h3>
+          <span id="resultCount" class="result-pill">12 destinations</span>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+
+          <article class="destination-card" id="belihuloya"
+                   data-name="belihuloya river village" data-district="ratnapura" data-category="nature adventure"
+                   data-title="Belihuloya" data-image="images/beli6.jpg"
+                   data-description="Belihuloya is known for its scenic mountain landscapes, flowing streams and peaceful natural surroundings. It is a wonderful place to enjoy the outdoors and explore the surrounding countryside."
+                   data-activities="Nature walks, photography and enjoying the scenery.">
+            <div class="card-image">
+              <img src="images/beli6.jpg" alt="Belihuloya landscape" loading="lazy">
+              <span class="district-badge">Ratnapura</span>
+              <span class="card-number">01</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">NATURE &amp; ADVENTURE</span>
+              <h3>Belihuloya River Village</h3>
+              <p>A peaceful destination with mountain views, flowing streams and refreshing natural scenery.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="bopath"
+                   data-name="bopath ella waterfall" data-district="ratnapura" data-category="waterfall nature"
+                   data-title="Bopath Ella" data-image="images/bopath-hq.jpg"
+                   data-description="Bopath Ella, near Kuruwita, is a well-known waterfall named for its resemblance to a Bo leaf. Its surrounding greenery makes it a popular natural attraction."
+                   data-activities="Sightseeing, nature photography and enjoying the waterfall from designated safe areas.">
+            <div class="card-image">
+              <img src="images/bopath-hq.jpg" alt="Bopath Ella waterfall" loading="lazy">
+              <span class="district-badge">Ratnapura</span>
+              <span class="card-number">02</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">WATERFALL</span>
+              <h3>Bopath Ella</h3>
+              <p>A beautiful waterfall recognised for its distinctive Bo-leaf shape and green surroundings.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="sinharaja"
+                   data-name="sinharaja forest reserve rainforest" data-district="ratnapura" data-category="nature wildlife"
+                   data-title="Sinharaja Forest Reserve" data-image="images/sinharaja.jpg"
+                   data-description="Sinharaja is a famous tropical rainforest known for its rich biodiversity and many endemic species. It is an important natural heritage site in Sri Lanka."
+                   data-activities="Guided nature walks, birdwatching and observing rainforest biodiversity.">
+            <div class="card-image">
+              <img src="images/sinharaja.jpg" alt="Sinharaja rainforest" loading="lazy">
+              <span class="district-badge">Ratnapura area</span>
+              <span class="card-number">03</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">NATURE &amp; WILDLIFE</span>
+              <h3>Sinharaja Forest Reserve</h3>
+              <p>Explore a remarkable rainforest filled with tropical plants, birds and wildlife.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="sri-pada"
+                   data-name="sri pada adam's peak mountain" data-district="ratnapura" data-category="mountain culture"
+                   data-title="Sri Pada (Adam's Peak)" data-image="images/sri-padaya.jpg"
+                   data-description="Sri Pada is a sacred mountain associated with several religious traditions. Pilgrims and hikers visit the mountain for its spiritual significance and striking views."
+                   data-activities="Pilgrimage, hiking during suitable conditions and enjoying mountain scenery.">
+            <div class="card-image">
+              <img src="images/sri-padaya.jpg" alt="Sri Pada mountain" loading="lazy">
+              <span class="district-badge">Ratnapura side</span>
+              <span class="card-number">04</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">MOUNTAINS &amp; HERITAGE</span>
+              <h3>Sri Pada (Adam's Peak)</h3>
+              <p>A sacred mountain that attracts pilgrims and hikers from different backgrounds.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="saman-devalaya"
+                   data-name="sabaragamuwa maha saman devalaya temple" data-district="ratnapura" data-category="culture"
+                   data-title="Sabaragamuwa Maha Saman Devalaya" data-image="images/maha-saman-devalaya.webp"
+                   data-description="Located in the Ratnapura area, this historic shrine is dedicated to the deity Saman. It is an important place of worship and a significant part of the region's cultural heritage."
+                   data-activities="Visiting the shrine, learning about local traditions and appreciating its architecture.">
+            <div class="card-image">
+              <img src="images/maha-saman-devalaya.webp" alt="Saman Devalaya" loading="lazy">
+              <span class="district-badge">Ratnapura</span>
+              <span class="card-number">05</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">CULTURE &amp; HERITAGE</span>
+              <h3>Maha Saman Devalaya</h3>
+              <p>Discover a historic shrine connected to the spiritual and cultural traditions of Sabaragamuwa.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="ratnapura"
+                   data-name="ratnapura gem markets gemstone heritage" data-district="ratnapura" data-category="culture"
+                   data-title="Ratnapura Gem Heritage" data-image="images/ratnapura-gems.jpg"
+                   data-description="Ratnapura is widely associated with Sri Lanka's gemstone industry. The area's gem trade reflects a long-standing connection between local communities, gemstones and traditional knowledge."
+                   data-activities="Learning about gemstone traditions and visiting established gem businesses.">
+            <div class="card-image">
+              <img src="images/ratnapura-gems.jpg" alt="Gemstones in Ratnapura" loading="lazy">
+              <span class="district-badge">Ratnapura</span>
+              <span class="card-number">06</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">CULTURE &amp; HERITAGE</span>
+              <h3>Ratnapura Gem Heritage</h3>
+              <p>Discover the gemstone traditions that helped make Ratnapura famous.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="theli-ella"
+                   data-name="theli ella falls waterfall kegalle" data-district="kegalle" data-category="waterfall nature"
+                   data-title="Theli Ella Falls" data-image="images/TheliEllaFalls.webp"
+                   data-description="Theli Ella Falls is a scenic waterfall in the Kegalle District. Its green surroundings make it a peaceful place for nature lovers."
+                   data-activities="Sightseeing, photography and enjoying the surrounding landscape from safe viewpoints.">
+            <div class="card-image">
+              <img src="images/TheliEllaFalls.webp" alt="Theli Ella Falls" loading="lazy">
+              <span class="district-badge">Kegalle</span>
+              <span class="card-number">07</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">WATERFALL</span>
+              <h3>Theli Ella Falls</h3>
+              <p>A beautiful waterfall hidden within the natural surroundings of Kegalle District, providing a peaceful escape for nature lovers.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="udawalawe"
+                   data-name="udawalawe national park elephants wildlife" data-district="ratnapura" data-category="wildlife nature"
+                   data-title="Udawalawe National Park" data-image="images/udawalawe.jpg"
+                   data-description="Udawalawe National Park is famous for its elephants and open landscapes. The park is a popular place to learn about Sri Lanka's wildlife and natural ecosystems."
+                   data-activities="Responsible wildlife observation through authorised safari operators.">
+            <div class="card-image">
+              <img src="images/udawalawe.jpg" alt="Elephants at Udawalawe" loading="lazy">
+              <span class="district-badge">Southern area</span>
+              <span class="card-number">08</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">WILDLIFE</span>
+              <h3>Udawalawe National Park</h3>
+              <p>A wildlife destination known for elephant sightings and open natural habitats.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="kitulgala"
+                   data-name="kitulgala kelani river rafting rainforest" data-district="kegalle" data-category="adventure nature"
+                   data-title="Kitulgala" data-image="images/kitulgala.jpg"
+                   data-description="Kitulgala is known for its rainforest scenery and the Kelani River. It is a popular destination for nature-based tourism and guided outdoor activities."
+                   data-activities="Guided river activities, nature walks and rainforest photography.">
+            <div class="card-image">
+              <img src="images/kitulgala.jpg" alt="Kitulgala and Kelani River" loading="lazy">
+              <span class="district-badge">Kegalle</span>
+              <span class="card-number">09</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">ADVENTURE &amp; NATURE</span>
+              <h3>Kitulgala</h3>
+              <p>Experience river scenery and lush rainforest landscapes in a well-known adventure destination.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="pinnawala"
+                   data-name="pinnawala elephant orphanage elephants" data-district="kegalle" data-category="wildlife"
+                   data-title="Pinnawala Elephant Orphanage" data-image="images/pinnawala.jpg"
+                   data-description="Pinnawala is a well-known elephant facility in Kegalle District. Visitors can learn about elephants and the challenges involved in their care and conservation."
+                   data-activities="Learning about elephants and observing them in designated visitor areas.">
+            <div class="card-image">
+              <img src="images/pinnawala.jpg" alt="Elephants at Pinnawala" loading="lazy">
+              <span class="district-badge">Kegalle</span>
+              <span class="card-number">10</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">WILDLIFE</span>
+              <h3>Pinnawala Elephant Orphanage</h3>
+              <p>A recognised elephant facility where visitors can learn about elephant care.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="bible-rock"
+                   data-name="bible rock bathalegala mountain hiking" data-district="kegalle" data-category="mountain adventure"
+                   data-title="Bible Rock (Bathalegala)" data-image="images/bible-rock.jpg"
+                   data-description="Bible Rock, also called Bathalegala, is a distinctive rock formation in the Kegalle area. Its shape and surrounding scenery make it a notable landmark."
+                   data-activities="Viewing the landscape, photography and hiking where access and conditions permit.">
+            <div class="card-image">
+              <img src="images/bible-rock.jpg" alt="Bible Rock" loading="lazy">
+              <span class="district-badge">Kegalle area</span>
+              <span class="card-number">11</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">MOUNTAINS &amp; HIKING</span>
+              <h3>Bible Rock</h3>
+              <p>A remarkable rock formation surrounded by the landscapes of the Kegalle region.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+          <article class="destination-card" id="asupini-ella"
+                   data-name="asupini ella waterfall aranayake" data-district="kegalle" data-category="waterfall nature"
+                   data-title="Asupini Ella" data-image="images/asupini-ella.webp"
+                   data-description="Asupini Ella is a waterfall in the Aranayake area of Kegalle District. It is a scenic natural attraction for visitors exploring the region."
+                   data-activities="Sightseeing, nature photography and enjoying the surrounding landscape from safe locations.">
+            <div class="card-image">
+              <img src="images/asupini-ella.webp" alt="Asupini Ella waterfall" loading="lazy">
+              <span class="district-badge">Kegalle</span>
+              <span class="card-number">12</span>
+            </div>
+            <div class="card-content">
+              <span class="category-label">WATERFALL</span>
+              <h3>Asupini Ella</h3>
+              <p>Discover a scenic waterfall tucked into the green landscape of the Aranayake area.</p>
+              <button class="details-btn" type="button">Discover Place <span>↗</span></button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="no-results" id="noResults" hidden>
+          <span aria-hidden="true"><svg class="ui-icon" style="width:34px;height:34px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <h3>No destinations found</h3>
+          <p>Try another search term or choose a different category.</p>
+          <button id="resetFilters" class="btn-emerald" type="button">Show All Destinations</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-tips reveal">
+      <div class="container tips-shell">
+        <div class="tips-intro">
+          <span class="section-label">TRAVEL RESPONSIBLY</span>
+          <h2>Good Journeys<br>Leave Good Memories.</h2>
+          <p>Enjoy the beauty of Sabaragamuwa while respecting its people, culture and natural environment.</p>
+        </div>
+
+        <div class="tips-list">
+          <div class="tip-item">
+            <span class="tip-num">01</span>
+            <div>
+              <h3>Check the Weather</h3>
+              <p>Rain can affect waterfall visits, hiking trails and travel conditions.</p>
+            </div>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-num">02</span>
+            <div>
+              <h3>Respect Nature</h3>
+              <p>Keep destinations clean and avoid disturbing wildlife or damaging plants.</p>
+            </div>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-num">03</span>
+            <div>
+              <h3>Plan Your Journey</h3>
+              <p>Check transport, access conditions and local guidance before setting out.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-columns-wrapper">
+      <div class="footer-col">
+        <h3><span class="footer-logo-icon"><img src="../images/logo.png" alt="Explore Sabaragamuwa logo"></span> Explore Sabaragamuwa</h3>
+        <p>Dedicated to promoting sustainable eco-tourism, cultural heritage and natural exploration across Sabaragamuwa Province, Sri Lanka.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="destination.html">Destination</a></li>
+          <li><a href="../package/packages.html">Package</a></li>
+          <li><a href="../map/map-feedback.html">Map &amp; Feedback</a></li>
+          <li><a href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul>
+          <li><a href="#belihuloya">Belihuloya</a></li>
+          <li><a href="#bopath">Bopath Ella</a></li>
+          <li><a href="#kitulgala">Kitulgala</a></li>
+          <li><a href="#explore">All Destinations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact &amp; Info</h4>
+        <div class="footer-contact-item"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> <span>&copy; Explore Sabaragamuwa</span></div>
+        <div class="footer-contact-item"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7A2 2 0 0 1 22 16.9z"/></svg> <span>+94 (0)77 123 4567</span></div>
+        <div class="footer-contact-item"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> <span>info@exploresabaragamuwa.lk</span></div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <p>&copy; 2026 Explore Sabaragamuwa | All Rights Reserved.</p>
+      <p class="footer-admin-credit">Main Admin: Jason Yaasiel</p>
+      <p>Designed with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="destinationModal" aria-hidden="true">
+    <div class="destination-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close details" type="button">&times;</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-content">
+        <span class="section-label" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-location" id="modalLocation"></p>
+        <p id="modalDescription"></p>
+
+        <div class="activities-box">
+          <h3>Things to Explore</h3>
+          <p id="modalActivities"></p>
+        </div>
+
+        <div class="modal-actions">
+          <a id="mapLink" class="btn-gold" href="#" target="_blank" rel="noopener noreferrer">Find on Google Maps ↗</a>
+          <a class="btn-emerald" href="../package/packages.html">Plan in Package Builder &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/shared.js"></script>
+  <script src="destination.js"></script>
+</body>
+</html>

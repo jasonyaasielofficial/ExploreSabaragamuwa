@@ -1,0 +1,239 @@
+/* Map & Feedback Page Styles — built on ../css/shared.css */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.map-section {
+  padding: 76px 0;
+}
+
+.map-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.map-filter-btn {
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-light);
+  background: var(--surface);
+  color: var(--ink-700);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.map-filter-btn.active {
+  background: var(--emerald-800);
+  color: #ffffff;
+  border-color: var(--emerald-800);
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.map-sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  max-height: 560px;
+  overflow: hidden;
+}
+
+.sidebar-head {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar-head h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+
+.place-count-pill {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--emerald-100);
+  color: var(--emerald-800);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.place-list {
+  list-style: none;
+  overflow-y: auto;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.place-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: var(--ivory);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.place-item:hover {
+  background: var(--emerald-50);
+  border-color: rgba(45, 106, 79, 0.25);
+}
+
+.place-item.active {
+  background: var(--emerald-800);
+  color: #ffffff;
+}
+
+.place-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--border-light);
+}
+
+.place-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.place-info h4 {
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.place-info span {
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+.map-wrap {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  min-height: 560px;
+  background: var(--surface-alt);
+}
+
+.map-wrap iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  border: 0;
+  display: block;
+}
+
+.reset-map-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(233, 196, 106, 0.5);
+  background: rgba(14, 38, 27, 0.9);
+  color: var(--gold-400);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+/* Feedback Section */
+.feedback-section {
+  background: var(--emerald-50);
+  border-top: 1px solid var(--border-light);
+  padding: 76px 0;
+}
+
+.review-box {
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-field label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink-700);
+}
+
+.form-field select {
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  background: var(--ivory);
+  font-size: 0.94rem;
+  color: var(--ink-900);
+}
+
+.submit-btn {
+  width: 100%;
+  display: block;
+  text-align: center;
+}
+
+.submit-btn[hidden] {
+  display: none;
+}
+
+.review-note {
+  font-size: 0.85rem;
+  color: var(--ink-500);
+  margin-top: 12px;
+}
+
+@media (max-width: 960px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+  .map-sidebar {
+    max-height: 320px;
+  }
+  .map-wrap,
+  .map-wrap iframe {
+    min-height: 400px;
+  }
+}
